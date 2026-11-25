@@ -1,0 +1,11 @@
+table,category,reports,banks
+stage,raw development reports,1159480,23426
+stage,at risk at report date,1158226,23422
+stage,eligible on assumed decision date,1151564,23341
+stage,eligible with complete outcome window,1151564,23341
+exclusive,eligible: no recorded exit within horizon,1102064,22468
+exclusive,eligible: observed failure,7900,2277
+exclusive,eligible: other recorded exit within horizon,41600,12309
+exclusive,excluded at report date,1254,274
+exclusive,exited by decision,6662,6662
+exclusive,incomplete outcome window,0,0

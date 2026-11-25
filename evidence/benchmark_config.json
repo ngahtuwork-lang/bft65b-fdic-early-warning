@@ -1,0 +1,12 @@
+{
+  "python": "3.13.5",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "pandas": "2.2.3",
+  "polars": "1.39.3",
+  "logical_cpus": 22,
+  "ram_gib": 31.61461639404297,
+  "columns_read": 24,
+  "trials": 3,
+  "polars_threads": 4,
+  "cache": "OS file cache left intact; engines alternate"
+}

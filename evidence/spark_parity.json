@@ -1,0 +1,10 @@
+{
+  "rows": 1663807,
+  "mismatches": 0,
+  "seconds": 89.4570071999915,
+  "startup_s": 7.329611200024374,
+  "features": 48,
+  "spark": "3.5.8",
+  "master": "local[2]",
+  "java": "1.8.0_401"
+}

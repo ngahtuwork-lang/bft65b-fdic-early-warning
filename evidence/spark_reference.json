@@ -1,0 +1,72 @@
+{
+  "snapshot_sha256": "b6d92bb6141918a388d4e1fd385497345e31af8d365b59c51e470de07d04f17c",
+  "spark": {
+    "spark": "3.5.8",
+    "master": "local[2]",
+    "java": "1.8.0_401",
+    "startup_s": 3.4588586000027135,
+    "join": {
+      "25": {
+        "runs_s": [
+          0.624609499995131,
+          0.6142447999445722,
+          0.5855219000368379
+        ],
+        "median_s": 0.6142447999445722,
+        "groups": 430
+      },
+      "50": {
+        "runs_s": [
+          0.662612599960994,
+          0.5722736000316218,
+          0.6126121999695897
+        ],
+        "median_s": 0.6126121999695897,
+        "groups": 841
+      },
+      "100": {
+        "runs_s": [
+          0.8046377000282519,
+          0.7242394000058994,
+          0.6402934999787249
+        ],
+        "median_s": 0.7242394000058994,
+        "groups": 1646
+      }
+    },
+    "aggregate": {
+      "runs_s": [
+        0.5480988000053912,
+        0.5306891000363976,
+        0.4530568000045605
+      ],
+      "median_s": 0.5306891000363976,
+      "groups": 106
+    },
+    "feature_parity": {
+      "rows": 1663807,
+      "mismatched_rows": 0,
+      "features": 10,
+      "relative_tolerance": 1e-10,
+      "absolute_tolerance": 1e-12
+    },
+    "mllib": {
+      "features": [
+        "capital",
+        "roa",
+        "log_assets"
+      ],
+      "train_rows": 970710,
+      "validation_rows": 148170,
+      "area_under_pr": 0.010866164389351922,
+      "area_under_roc": 0.7551316251366128,
+      "fit_and_score_s": 12.629219499998726
+    },
+    "timing_note_en": "Spark results were recorded on the same snapshot in local[2], with one warm-up and three measured runs per workload.",
+    "timing_note_vi": "S\u1ed1 \u0111o Spark l\u1ea5y t\u1eeb c\u00f9ng b\u1ea3n ch\u1ee5p \u1edf ch\u1ebf \u0111\u1ed9 local[2], m\u1ed7i t\u00e1c v\u1ee5 c\u00f3 m\u1ed9t l\u01b0\u1ee3t l\u00e0m n\u00f3ng v\u00e0 ba l\u01b0\u1ee3t t\u00ednh gi\u1edd."
+  },
+  "spark_plans": {
+    "spark_plan.txt": "== Physical Plan ==\nAdaptiveSparkPlan (19)\n+- == Final Plan ==\n   * Sort (12)\n   +- AQEShuffleRead (11)\n      +- ShuffleQueryStage (10), Statistics(sizeInBytes=5.0 KiB, rowCount=106)\n         +- Exchange (9)\n            +- * HashAggregate (8)\n               +- AQEShuffleRead (7)\n                  +- ShuffleQueryStage (6), Statistics(sizeInBytes=5.8 KiB, rowCount=106)\n                     +- Exchange (5)\n                        +- * HashAggregate (4)\n                           +- * Filter (3)\n                              +- * ColumnarToRow (2)\n                                 +- Scan parquet  (1)\n+- == Initial Plan ==\n   Sort (18)\n   +- Exchange (17)\n      +- HashAggregate (16)\n         +- Exchange (15)\n            +- HashAggregate (14)\n               +- Filter (13)\n                  +- Scan parquet  (1)\n\n\nPushedFilters: [IsNotNull(REPDTE), IsNotNull(ASSET), GreaterThanOrEqual(REPDTE,20000101), GreaterThan(ASSET,0.0)]\nReadSchema: struct<REPDTE:string,ASSET:double,EQ:double>\nArguments: hashpartitioning(REPDTE#391, 4), ENSURE_REQUIREMENTS, [plan_id=335]\nArguments: hashpartitioning(REPDTE#391, 4), ENSURE_REQUIREMENTS, [plan_id=310]",
+    "spark_join_plan.txt": "== Physical Plan ==\nAdaptiveSparkPlan (30)\n+- == Final Plan ==\n   * Sort (19)\n   +- AQEShuffleRead (18)\n      +- ShuffleQueryStage (17), Statistics(sizeInBytes=102.9 KiB, rowCount=1.65E+3)\n         +- Exchange (16)\n            +- * HashAggregate (15)\n               +- AQEShuffleRead (14)\n                  +- ShuffleQueryStage (13), Statistics(sizeInBytes=116.2 KiB, rowCount=1.65E+3)\n                     +- Exchange (12)\n                        +- * HashAggregate (11)\n                           +- * Project (10)\n                              +- * BroadcastHashJoin LeftOuter BuildRight (9)\n                                 :- * Filter (3)\n                                 :  +- * ColumnarToRow (2)\n                                 :     +- Scan parquet  (1)\n                                 +- BroadcastQueryStage (8), Statistics(sizeInBytes=2.7 MiB, rowCount=2.78E+4)\n                                    +- BroadcastExchange (7)\n                                       +- * Filter (6)\n                                          +- * ColumnarToRow (5)\n                                             +- Scan parquet  (4)\n+- == Initial Plan ==\n   Sort (29)\n   +- Exchange (28)\n      +- HashAggregate (27)\n         +- Exchange (26)\n            +- HashAggregate (25)\n               +- Project (24)\n                  +- BroadcastHashJoin LeftOuter BuildRight (23)\n                     :- Filter (20)\n                     :  +- Scan parquet  (1)\n                     +- BroadcastExchange (22)\n                        +- Filter (21)\n                           +- Scan parquet  (4)\n\n\nPushedFilters: [IsNotNull(ASSET), GreaterThan(ASSET,0.0)]\nReadSchema: struct<CERT:bigint,REPDTE:string,ASSET:double,EQ:double>\nPushedFilters: [IsNotNull(CERT)]\nReadSchema: struct<CERT:bigint,BKCLASS:string>\nArguments: hashpartitioning(REPDTE#1379, BKCLASS#1406, 4), ENSURE_REQUIREMENTS, [plan_id=2742]\nArguments: hashpartitioning(REPDTE#1379, BKCLASS#1406, 4), ENSURE_REQUIREMENTS, [plan_id=2640]"
+  }
+}

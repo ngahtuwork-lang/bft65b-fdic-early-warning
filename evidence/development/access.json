@@ -1,0 +1,11 @@
+{
+  "inputs": [
+    "exits.parquet",
+    "failure_events.parquet",
+    "oof.parquet",
+    "resolution_cost.parquet"
+  ],
+  "probe": "denied",
+  "cost_opened_after_all_thresholds": true,
+  "oof_sha256": "c8bfd36507cc3bc53d38f7392c65f262af5eb7d0f2ffec17b3632c5e8a697baa"
+}

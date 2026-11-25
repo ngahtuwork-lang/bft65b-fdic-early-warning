@@ -1,0 +1,10 @@
+{
+  "population": "Locked development inputs only. Day 45 eligibility and matured four-quarter labels.",
+  "assessment_folds": [1,2,3],
+  "fits": "Same 40 inputs and 90 rounds, balanced versus unit weights. Extend each frozen fit through the gap preceding the next assessment only to supply older out-of-sample scores.",
+  "sigmoid": "Fit on eligible earlier protocol folds only. Positive slope on raw log odds.",
+  "update": "At each decision use the latest eight consecutive matured report quarters. Keep prior sigmoid slope; solve an intercept matching observed positives. Fall back to the pooled sigmoid if coverage or both classes are missing.",
+  "uncertainty": "500 percentile bootstrap replicates resampling entire CERT trajectories within each period and scope, seed 65. Observed fraction and expected minus observed fraction, conditional on fitted forecasts.",
+  "scope": "All eligible; common top 3 percent and common frozen balanced-score gate (descriptive); own cap. Separately compare prospective floors fitted to earlier outcomes by the existing 99 percent event and timely-coverage rule.",
+  "decision": "Weight change requires at least maintained distinct detections then early cases at equal capacity, then AP. For probability display require smaller absolute queue calibration error in most periods and smaller aggregate discrepancy; show both losses, interval estimates and quiet-era behavior."
+}

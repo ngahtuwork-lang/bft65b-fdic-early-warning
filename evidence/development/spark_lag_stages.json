@@ -1,0 +1,49 @@
+{
+  "rows": 1159480,
+  "available": 1133314,
+  "sum_lag": 112316.36872514314,
+  "stages": [
+    {
+      "stageId": 6,
+      "attemptId": 0,
+      "numCompleteTasks": 1,
+      "executorRunTime": 17,
+      "shuffleReadBytes": 210,
+      "shuffleWriteBytes": 0,
+      "memoryBytesSpilled": 0,
+      "diskBytesSpilled": 0
+    },
+    {
+      "stageId": 3,
+      "attemptId": 0,
+      "numCompleteTasks": 3,
+      "executorRunTime": 1767,
+      "shuffleReadBytes": 15319398,
+      "shuffleWriteBytes": 210,
+      "memoryBytesSpilled": 0,
+      "diskBytesSpilled": 0
+    },
+    {
+      "stageId": 1,
+      "attemptId": 0,
+      "numCompleteTasks": 2,
+      "executorRunTime": 2573,
+      "shuffleReadBytes": 0,
+      "shuffleWriteBytes": 15319398,
+      "memoryBytesSpilled": 0,
+      "diskBytesSpilled": 0
+    },
+    {
+      "stageId": 0,
+      "attemptId": 0,
+      "numCompleteTasks": 1,
+      "executorRunTime": 351,
+      "shuffleReadBytes": 0,
+      "shuffleWriteBytes": 0,
+      "memoryBytesSpilled": 0,
+      "diskBytesSpilled": 0
+    }
+  ],
+  "spark": "3.5.8",
+  "master": "local[2]"
+}

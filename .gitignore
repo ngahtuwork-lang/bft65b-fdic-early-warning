@@ -1,0 +1,9 @@
+/data_raw/
+/work/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+*.joblib
+*.parquet
+.env

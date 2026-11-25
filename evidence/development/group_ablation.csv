@@ -1,0 +1,21 @@
+fold,omitted_group,dropped,ap,reviews,caught,early90,delta_ap,delta_early90,delta_caught,delta_reviews
+1,full,,0.35475815317655646,4121,607,529,0.0,0,0,0
+1,capital,"capital, tier1_leverage, total_risk_capital, capital_brokered_interaction, capital_change_1q, capital_change_4q",0.31192427165734343,4121,562,481,-0.042833881519213024,-48,-45,0
+1,funding and liquidity,"deposits, liquidity, growth_deposits, brokered_share, domestic_deposit_share, securities_to_assets, cash_to_assets, capital_brokered_interaction, liquidity_change_1q, brokered_share_change_1q, liquidity_change_4q, brokered_share_change_4q",0.35896870659728514,4121,596,522,0.00421055342072868,-7,-11,0
+1,credit quality and portfolio,"loans, noncurrent, reserves, net_loans_to_assets, real_estate_share, commercial_loan_share, consumer_loan_share, repossessed_to_assets, past_due_30_89_to_assets, past_due_90_to_assets, nonaccrual_to_assets, noncurrent_change_1q, noncurrent_change_4q",0.32004374206720515,4121,581,498,-0.034714411109351306,-31,-26,0
+1,profitability,"roa, nim, roa_change_1q, nim_change_1q, roa_change_4q, nim_change_4q",0.36692228305829006,4121,598,518,0.012164129881733599,-11,-9,0
+2,full,,0.318829150594112,6982,630,467,0.0,0,0,0
+2,capital,"capital, tier1_leverage, total_risk_capital, capital_brokered_interaction, capital_change_1q, capital_change_4q",0.27237008762611997,6982,580,428,-0.046459062967992015,-39,-50,0
+2,funding and liquidity,"deposits, liquidity, growth_deposits, brokered_share, domestic_deposit_share, securities_to_assets, cash_to_assets, capital_brokered_interaction, liquidity_change_1q, brokered_share_change_1q, liquidity_change_4q, brokered_share_change_4q",0.3107126924086831,6982,618,466,-0.008116458185428888,-1,-12,0
+2,credit quality and portfolio,"loans, noncurrent, reserves, net_loans_to_assets, real_estate_share, commercial_loan_share, consumer_loan_share, repossessed_to_assets, past_due_30_89_to_assets, past_due_90_to_assets, nonaccrual_to_assets, noncurrent_change_1q, noncurrent_change_4q",0.33017430617838817,6982,646,480,0.011345155584276179,13,16,0
+2,profitability,"roa, nim, roa_change_1q, nim_change_1q, roa_change_4q, nim_change_4q",0.3192542094351474,6982,642,479,0.00042505884103538616,12,12,0
+3,full,,0.12534572930098384,5081,21,20,0.0,0,0,0
+3,capital,"capital, tier1_leverage, total_risk_capital, capital_brokered_interaction, capital_change_1q, capital_change_4q",0.10858772177474865,5081,20,18,-0.016758007526235186,-2,-1,0
+3,funding and liquidity,"deposits, liquidity, growth_deposits, brokered_share, domestic_deposit_share, securities_to_assets, cash_to_assets, capital_brokered_interaction, liquidity_change_1q, brokered_share_change_1q, liquidity_change_4q, brokered_share_change_4q",0.12191063104906064,5081,21,20,-0.003435098251923202,0,0,0
+3,credit quality and portfolio,"loans, noncurrent, reserves, net_loans_to_assets, real_estate_share, commercial_loan_share, consumer_loan_share, repossessed_to_assets, past_due_30_89_to_assets, past_due_90_to_assets, nonaccrual_to_assets, noncurrent_change_1q, noncurrent_change_4q",0.12067232496045233,5081,21,19,-0.004673404340531512,-1,0,0
+3,profitability,"roa, nim, roa_change_1q, nim_change_1q, roa_change_4q, nim_change_4q",0.11851978797015579,5081,19,17,-0.0068259413308280475,-3,-2,0
+4,full,,0.052240559184255006,4431,8,7,0.0,0,0,0
+4,capital,"capital, tier1_leverage, total_risk_capital, capital_brokered_interaction, capital_change_1q, capital_change_4q",0.02522135720421877,4431,9,7,-0.027019201980036236,0,1,0
+4,funding and liquidity,"deposits, liquidity, growth_deposits, brokered_share, domestic_deposit_share, securities_to_assets, cash_to_assets, capital_brokered_interaction, liquidity_change_1q, brokered_share_change_1q, liquidity_change_4q, brokered_share_change_4q",0.03663876080745585,4431,8,6,-0.015601798376799154,-1,0,0
+4,credit quality and portfolio,"loans, noncurrent, reserves, net_loans_to_assets, real_estate_share, commercial_loan_share, consumer_loan_share, repossessed_to_assets, past_due_30_89_to_assets, past_due_90_to_assets, nonaccrual_to_assets, noncurrent_change_1q, noncurrent_change_4q",0.026828667653590155,4431,7,5,-0.02541189153066485,-2,-1,0
+4,profitability,"roa, nim, roa_change_1q, nim_change_1q, roa_change_4q, nim_change_4q",0.03719084949699643,4431,8,7,-0.015049709687258578,0,0,0

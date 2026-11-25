@@ -1,0 +1,310 @@
+[
+  {
+    "author": "Apache Software Foundation",
+    "year": "n.d.",
+    "title": "Apache Parquet file format",
+    "publication": "",
+    "url": "https://parquet.apache.org/docs/file-format/"
+  },
+  {
+    "author": "Apache Spark",
+    "year": "n.d.",
+    "title": "Monitoring and instrumentation (Spark 3.5.8)",
+    "publication": "",
+    "url": "https://spark.apache.org/docs/3.5.8/monitoring.html"
+  },
+  {
+    "author": "Armbrust, M., Xin, R. S., Lian, C., Huai, Y., Liu, D., Bradley, J. K., Meng, X., Kaftan, T., Franklin, M. J., Ghodsi, A., & Zaharia, M.",
+    "year": "2015",
+    "title": "Spark SQL: Relational data processing in Spark",
+    "publication": "<i>Proceedings of the 2015 ACM SIGMOD International Conference on Management of Data</i> (pp. 1383–1394). ACM",
+    "url": "https://doi.org/10.1145/2723372.2742797"
+  },
+  {
+    "author": "Basel Committee on Banking Supervision",
+    "year": "2013",
+    "title": "Principles for effective risk data aggregation and risk reporting",
+    "publication": "Bank for International Settlements",
+    "url": "https://www.bis.org/publ/bcbs239.htm"
+  },
+  {
+    "author": "Betz, F., Oprică, S., Peltonen, T. A., & Sarlin, P.",
+    "year": "2013",
+    "title": "Predicting distress in European banks (Working Paper No. 1597)",
+    "publication": "European Central Bank",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecbwp1597.pdf"
+  },
+  {
+    "author": "Carmona, P., Climent, F., & Momparler, A.",
+    "year": "2019",
+    "title": "Predicting failure in the U.S. banking sector: An extreme gradient boosting approach",
+    "publication": "<i>International Review of Economics &amp; Finance, 61</i>, 304–323",
+    "url": "https://doi.org/10.1016/j.iref.2018.03.008"
+  },
+  {
+    "author": "Cawley, G. C., & Talbot, N. L. C.",
+    "year": "2010",
+    "title": "On over-fitting in model selection and subsequent selection bias in performance evaluation",
+    "publication": "<i>Journal of Machine Learning Research, 11</i>, 2079–2107",
+    "url": "https://www.jmlr.org/papers/v11/cawley10a.html"
+  },
+  {
+    "author": "Correia, S., Luck, S., & Verner, E.",
+    "year": "2024",
+    "title": "Failing banks (Staff Report No. 1117)",
+    "publication": "Federal Reserve Bank of New York",
+    "url": "https://doi.org/10.59576/sr.1117"
+  },
+  {
+    "author": "Correia, S., Luck, S., & Verner, E.",
+    "year": "2025",
+    "title": "Supervising failing banks (Staff Report No. 1168)",
+    "publication": "Federal Reserve Bank of New York",
+    "url": "https://doi.org/10.59576/sr.1168"
+  },
+  {
+    "author": "Costello, A. M., Granja, J., & Weber, J.",
+    "year": "2019",
+    "title": "Do strict regulators increase the transparency of banks?",
+    "publication": "<i>Journal of Accounting Research, 57</i>(3), 603-637",
+    "url": "https://doi.org/10.1111/1475-679X.12255"
+  },
+  {
+    "author": "Federal Deposit Insurance Corporation",
+    "year": "2003",
+    "title": "FDIC Banking Review, volume 15, number 3",
+    "publication": "",
+    "url": "https://archive.fdic.gov/view/fdic/9808/fdic_9808_DS1.pdf"
+  },
+  {
+    "author": "Federal Deposit Insurance Corporation",
+    "year": "n.d.-a",
+    "title": "BankFind Suite: API and field dictionaries",
+    "publication": "",
+    "url": "https://api.fdic.gov/banks/docs/"
+  },
+  {
+    "author": "Federal Deposit Insurance Corporation",
+    "year": "n.d.-b",
+    "title": "Business combinations",
+    "publication": "",
+    "url": "https://banks.data.fdic.gov/bankfind-suite/oscr/business_combinations"
+  },
+  {
+    "author": "Federal Deposit Insurance Corporation",
+    "year": "n.d.-c",
+    "title": "Failures and assistance: Data definitions",
+    "publication": "",
+    "url": "https://banks.data.fdic.gov/bankfind-suite/failures/help"
+  },
+  {
+    "author": "Federal Deposit Insurance Corporation, Office of Inspector General",
+    "year": "2019",
+    "title": "Offsite reviews of 1- and 2-rated institutions (Report No. EVAL-20-002)",
+    "publication": "",
+    "url": "https://www.fdicoig.gov/sites/default/files/reports/2022-08/20-002EVAL.pdf"
+  },
+  {
+    "author": "Federal Financial Institutions Examination Council",
+    "year": "2020",
+    "title": "FFIEC 051 call report instruction book update, March 2020",
+    "publication": "",
+    "url": "https://www.fdic.gov/system/files/2024-05/2020-03-051-inserts.pdf"
+  },
+  {
+    "author": "Federal Financial Institutions Examination Council",
+    "year": "n.d.-a",
+    "title": "Central Data Repository: Public data distribution",
+    "publication": "",
+    "url": "https://www.cdr.ffiec.gov/Public/HelpFiles/WelcomeAdditionalInfo.htm"
+  },
+  {
+    "author": "Federal Financial Institutions Examination Council",
+    "year": "n.d.-b",
+    "title": "Uniform Bank Performance Report",
+    "publication": "",
+    "url": "https://www.ffiec.gov/data/ubpr"
+  },
+  {
+    "author": "Federal Financial Institutions Examination Council",
+    "year": "n.d.-c",
+    "title": "Central Data Repository",
+    "publication": "",
+    "url": "https://www.ffiec.gov/node/31"
+  },
+  {
+    "author": "Federal Financial Institutions Examination Council",
+    "year": "n.d.-d",
+    "title": "Submission flow",
+    "publication": "",
+    "url": "https://cdr.ffiec.gov/CDR/Public/CDRHelp/FI%20User%20Guide%20-%20Submission%20flow.htm"
+  },
+  {
+    "author": "Federal Reserve Bank of Minneapolis",
+    "year": "2011",
+    "title": "Measuring asset quality",
+    "publication": "",
+    "url": "https://www.minneapolisfed.org/article/2011/measuring-asset-quality"
+  },
+  {
+    "author": "Henryy2510",
+    "year": "n.d.",
+    "title": "Bank failure early warning [Source code]",
+    "publication": "GitHub",
+    "url": "https://github.com/Henryy2510/bank-failure-early-warning"
+  },
+  {
+    "author": "Hyndman, R. J., & Athanasopoulos, G.",
+    "year": "2021",
+    "title": "Forecasting: Principles and practice (3rd ed.)",
+    "publication": "OTexts",
+    "url": "https://otexts.com/fpp3/"
+  },
+  {
+    "author": "James, G., Witten, D., Hastie, T., & Tibshirani, R.",
+    "year": "2013",
+    "title": "An introduction to statistical learning: With applications in R",
+    "publication": "Springer",
+    "url": "https://doi.org/10.1007/978-1-4614-7138-7"
+  },
+  {
+    "author": "Kalibera, T., & Jones, R.",
+    "year": "2013",
+    "title": "Rigorous benchmarking in reasonable time",
+    "publication": "<i>Proceedings of the 2013 International Symposium on Memory Management</i> (pp. 63–74). ACM",
+    "url": "https://doi.org/10.1145/2464157.2464160"
+  },
+  {
+    "author": "Little, R. J. A., & Rubin, D. B.",
+    "year": "2019",
+    "title": "Statistical analysis with missing data (3rd ed.)",
+    "publication": "Wiley",
+    "url": "https://doi.org/10.1002/9781119482260"
+  },
+  {
+    "author": "Malikkidou, D., & Strohbach, W.",
+    "year": "2025",
+    "title": "Predicting bank distress in Europe: Using machine learning and a novel definition of distress (EBA Staff Paper No. 21)",
+    "publication": "European Banking Authority",
+    "url": "https://doi.org/10.2853/8659719"
+  },
+  {
+    "author": "McSherry, F., Isard, M., & Murray, D. G.",
+    "year": "2015",
+    "title": "Scalability! But at what COST?",
+    "publication": "15th Workshop on Hot Topics in Operating Systems",
+    "url": "https://www.usenix.org/system/files/conference/hotos15/hotos15-paper-mcsherry.pdf"
+  },
+  {
+    "author": "Mytkowicz, T., Diwan, A., Hauswirth, M., & Sweeney, P. F.",
+    "year": "2009",
+    "title": "Producing wrong data without doing anything obviously wrong!",
+    "publication": "<i>Proceedings of the 14th International Conference on Architectural Support for Programming Languages and Operating Systems</i> (pp. 265–276). ACM",
+    "url": "https://doi.org/10.1145/1508244.1508275"
+  },
+  {
+    "author": "National Economics University",
+    "year": "2026",
+    "title": "BFT65B final examination and FDIC starter code [Course materials]",
+    "publication": "",
+    "url": ""
+  },
+  {
+    "author": "Office of the Comptroller of the Currency",
+    "year": "n.d.",
+    "title": "Corporate applications search: Control number 1998-ML-02-0044",
+    "publication": "",
+    "url": "https://apps.occ.gov/CAS/home/details?FilingID=g06ryL3poP2N&FilingSubtypeID=1037&FilingTypeID=11"
+  },
+  {
+    "author": "Petropoulos, A., Siakoulis, V., Stavroulakis, E., & Vlachogiannakis, N. E.",
+    "year": "2020",
+    "title": "Predicting bank insolvencies using machine learning techniques",
+    "publication": "<i>International Journal of Forecasting, 36</i>(3), 1092–1113",
+    "url": "https://doi.org/10.1016/j.ijforecast.2019.11.005"
+  },
+  {
+    "author": "Polars",
+    "year": "n.d.",
+    "title": "Lazy optimizations",
+    "publication": "",
+    "url": "https://docs.pola.rs/user-guide/lazy/optimizations/"
+  },
+  {
+    "author": "Saerens, M., Latinne, P., & Decaestecker, C.",
+    "year": "2002",
+    "title": "Adjusting the outputs of a classifier to new a priori probabilities: A simple procedure",
+    "publication": "<i>Neural Computation, 14</i>(1), 21–41",
+    "url": "https://doi.org/10.1162/089976602753284446"
+  },
+  {
+    "author": "Saito, T., & Rehmsmeier, M.",
+    "year": "2015",
+    "title": "The precision-recall plot is more informative than the ROC plot when evaluating binary classifiers on imbalanced datasets",
+    "publication": "<i>PLOS ONE, 10</i>(3), e0118432",
+    "url": "https://doi.org/10.1371/journal.pone.0118432"
+  },
+  {
+    "author": "Sarlin, P.",
+    "year": "2013",
+    "title": "On policymakers’ loss functions and the evaluation of early warning systems (Working Paper No. 1509)",
+    "publication": "European Central Bank",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecbwp1509.pdf"
+  },
+  {
+    "author": "scikit-learn developers",
+    "year": "n.d.",
+    "title": "Probability calibration",
+    "publication": "scikit-learn documentation",
+    "url": "https://scikit-learn.org/stable/modules/calibration.html"
+  },
+  {
+    "author": "smkwray",
+    "year": "n.d.",
+    "title": "Bank fragility: Failure backtest [Source code]",
+    "publication": "GitHub",
+    "url": "https://github.com/smkwray/bankalm/blob/main/src/bankfragility/validation/failure_backtest.py"
+  },
+  {
+    "author": "Tibshirani, R.",
+    "year": "1996",
+    "title": "Regression shrinkage and selection via the lasso",
+    "publication": "<i>Journal of the Royal Statistical Society: Series B (Methodological), 58</i>(1), 267–288",
+    "url": "https://doi.org/10.1111/j.2517-6161.1996.tb02080.x"
+  },
+  {
+    "author": "U.S. Bureau of Labor Statistics",
+    "year": "2025a",
+    "title": "Historical Consumer Price Index for All Urban Consumers (CPI-U): U.S. city average, all items, by month",
+    "publication": "",
+    "url": "https://www.bls.gov/cpi/tables/supplemental-files/historical-cpi-u-202412.pdf"
+  },
+  {
+    "author": "U.S. Bureau of Labor Statistics",
+    "year": "2025b",
+    "title": "Occupational employment and wages, May 2024",
+    "publication": "",
+    "url": "https://www.bls.gov/news.release/archives/ocwage_04022025.pdf"
+  },
+  {
+    "author": "Van Calster, B., Nieboer, D., Vergouwe, Y., De Cock, B., Pencina, M. J., & Steyerberg, E. W.",
+    "year": "2016",
+    "title": "A calibration hierarchy for risk models was defined: From utopia to empirical data",
+    "publication": "<i>Journal of Clinical Epidemiology, 74</i>, 167–176",
+    "url": "https://doi.org/10.1016/j.jclinepi.2015.12.005"
+  },
+  {
+    "author": "van den Goorbergh, R., van Smeden, M., Timmerman, D., & Van Calster, B.",
+    "year": "2022",
+    "title": "The harm of class imbalance corrections for risk prediction models: Illustration and simulation using logistic regression",
+    "publication": "<i>Journal of the American Medical Informatics Association, 29</i>(9), 1525–1534",
+    "url": "https://doi.org/10.1093/jamia/ocac093"
+  },
+  {
+    "author": "Wheelock, D. C., & Wilson, P. W.",
+    "year": "1995",
+    "title": "Why do banks disappear? The determinants of U.S. bank failures and acquisitions (Working Paper 1995-013B)",
+    "publication": "Federal Reserve Bank of St. Louis",
+    "url": "https://fraser.stlouisfed.org/files/docs/publications/frbsl_wp/1995-013.pdf"
+  }
+]

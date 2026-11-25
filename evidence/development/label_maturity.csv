@@ -1,0 +1,5 @@
+fold,conservative_fit_boundary,last_train,latest_train_label_end,train_rows,prior_rows_immature,immature_rows_used,extra_embargo_rows
+1,1987-03-31,19851231,1986-12-31,143676,72136,0,0
+2,1990-03-31,19881231,1989-12-31,353870,64685,0,0
+3,1997-03-31,19951231,1996-12-31,753435,46934,0,0
+4,2002-03-31,20001231,2001-12-31,970710,39346,0,0

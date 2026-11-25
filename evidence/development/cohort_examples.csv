@@ -1,0 +1,5 @@
+example,CERT,REPDTE,failed_on,exit_on,decision,eligible,positive
+failure within horizon,1249,20040331,2004-06-25,2004-06-25,2004-05-15,True,True
+OCC-confirmed merger (1998-ML-02-0044),27486,19990331,,1999-04-01,1999-05-15,False,False
+failure on report date,31629,19890331,1989-03-31,1989-10-31,1989-05-15,False,False
+exit or failure on decision date,57532,20051231,,2006-02-14,2006-02-14,False,False

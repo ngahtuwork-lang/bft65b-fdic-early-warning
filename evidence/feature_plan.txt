@@ -1,0 +1,387 @@
+SORT BY [col("REPDTE"), col("CERT")]
+  SELECT [col("CERT"), col("REPDTE"), col("label"), when(col("log_assets").is_finite()).then(col("log_assets")).otherwise(null.cast(Float64)), when(col("capital").is_finite()).then(col("capital")).otherwise(null.cast(Float64)), when(col("deposits").is_finite()).then(col("deposits")).otherwise(null.cast(Float64)), when(col("liquidity").is_finite()).then(col("liquidity")).otherwise(null.cast(Float64)), when(col("loans").is_finite()).then(col("loans")).otherwise(null.cast(Float64)), when(col("noncurrent").is_finite()).then(col("noncurrent")).otherwise(null.cast(Float64)), when(col("reserves").is_finite()).then(col("reserves")).otherwise(null.cast(Float64)), when(col("roa").is_finite()).then(col("roa")).otherwise(null.cast(Float64)), when(col("growth_assets").is_finite()).then(col("growth_assets")).otherwise(null.cast(Float64)), when(col("growth_deposits").is_finite()).then(col("growth_deposits")).otherwise(null.cast(Float64)), when(col("brokered_share").is_finite()).then(col("brokered_share")).otherwise(null.cast(Float64)), when(col("domestic_deposit_share").is_finite()).then(col("domestic_deposit_share")).otherwise(null.cast(Float64)), when(col("securities_to_assets").is_finite()).then(col("securities_to_assets")).otherwise(null.cast(Float64)), when(col("cash_to_assets").is_finite()).then(col("cash_to_assets")).otherwise(null.cast(Float64)), when(col("net_loans_to_assets").is_finite()).then(col("net_loans_to_assets")).otherwise(null.cast(Float64)), when(col("real_estate_share").is_finite()).then(col("real_estate_share")).otherwise(null.cast(Float64)), when(col("commercial_loan_share").is_finite()).then(col("commercial_loan_share")).otherwise(null.cast(Float64)), when(col("consumer_loan_share").is_finite()).then(col("consumer_loan_share")).otherwise(null.cast(Float64)), when(col("repossessed_to_assets").is_finite()).then(col("repossessed_to_assets")).otherwise(null.cast(Float64)), when(col("past_due_30_89_to_assets").is_finite()).then(col("past_due_30_89_to_assets")).otherwise(null.cast(Float64)), when(col("past_due_90_to_assets").is_finite()).then(col("past_due_90_to_assets")).otherwise(null.cast(Float64)), when(col("nonaccrual_to_assets").is_finite()).then(col("nonaccrual_to_assets")).otherwise(null.cast(Float64)), when(col("nim").is_finite()).then(col("nim")).otherwise(null.cast(Float64)), when(col("tier1_leverage").is_finite()).then(col("tier1_leverage")).otherwise(null.cast(Float64)), when(col("total_risk_capital").is_finite()).then(col("total_risk_capital")).otherwise(null.cast(Float64)), when(col("capital_brokered_interaction").is_finite()).then(col("capital_brokered_interaction")).otherwise(null.cast(Float64)), when(col("capital_change_1q").is_finite()).then(col("capital_change_1q")).otherwise(null.cast(Float64)), when(col("liquidity_change_1q").is_finite()).then(col("liquidity_change_1q")).otherwise(null.cast(Float64)), when(col("noncurrent_change_1q").is_finite()).then(col("noncurrent_change_1q")).otherwise(null.cast(Float64)), when(col("roa_change_1q").is_finite()).then(col("roa_change_1q")).otherwise(null.cast(Float64)), when(col("log_assets_change_1q").is_finite()).then(col("log_assets_change_1q")).otherwise(null.cast(Float64)), when(col("brokered_share_change_1q").is_finite()).then(col("brokered_share_change_1q")).otherwise(null.cast(Float64)), when(col("nim_change_1q").is_finite()).then(col("nim_change_1q")).otherwise(null.cast(Float64)), when(col("capital_change_4q").is_finite()).then(col("capital_change_4q")).otherwise(null.cast(Float64)), when(col("liquidity_change_4q").is_finite()).then(col("liquidity_change_4q")).otherwise(null.cast(Float64)), when(col("noncurrent_change_4q").is_finite()).then(col("noncurrent_change_4q")).otherwise(null.cast(Float64)), when(col("roa_change_4q").is_finite()).then(col("roa_change_4q")).otherwise(null.cast(Float64)), when(col("log_assets_change_4q").is_finite()).then(col("log_assets_change_4q")).otherwise(null.cast(Float64)), when(col("brokered_share_change_4q").is_finite()).then(col("brokered_share_change_4q")).otherwise(null.cast(Float64)), when(col("nim_change_4q").is_finite()).then(col("nim_change_4q")).otherwise(null.cast(Float64)), when(col("roa_mean_4q").is_finite()).then(col("roa_mean_4q")).otherwise(null.cast(Float64)), when(col("roa_std_4q").is_finite()).then(col("roa_std_4q")).otherwise(null.cast(Float64)), when(col("nim_mean_4q").is_finite()).then(col("nim_mean_4q")).otherwise(null.cast(Float64)), when(col("nim_std_4q").is_finite()).then(col("nim_std_4q")).otherwise(null.cast(Float64)), when(col("capital_min_4q").is_finite()).then(col("capital_min_4q")).otherwise(null.cast(Float64)), when(col("liquidity_min_4q").is_finite()).then(col("liquidity_min_4q")).otherwise(null.cast(Float64)), when(col("noncurrent_slope_4q").is_finite()).then(col("noncurrent_slope_4q")).otherwise(null.cast(Float64)), when(col("roa_negative_count_4q").is_finite()).then(col("roa_negative_count_4q")).otherwise(null.cast(Float64))]
+    simple π 75/75 ["CERT", "REPDTE", "label", ... 72 other columns]
+       WITH_COLUMNS:
+       [[(col("capital")) - (col("capital_lag1"))].alias("capital_change_1q"), [(col("liquidity")) - (col("liquidity_lag1"))].alias("liquidity_change_1q"), [(col("noncurrent")) - (col("noncurrent_lag1"))].alias("noncurrent_change_1q"), [(col("roa")) - (col("roa_lag1"))].alias("roa_change_1q"), [(col("log_assets")) - (col("log_assets_lag1"))].alias("log_assets_change_1q"), [(col("brokered_share")) - (col("brokered_share_lag1"))].alias("brokered_share_change_1q"), [(col("nim")) - (col("nim_lag1"))].alias("nim_change_1q"), [(col("capital")) - (col("capital_lag4"))].alias("capital_change_4q"), [(col("liquidity")) - (col("liquidity_lag4"))].alias("liquidity_change_4q"), [(col("noncurrent")) - (col("noncurrent_lag4"))].alias("noncurrent_change_4q"), [(col("roa")) - (col("roa_lag4"))].alias("roa_change_4q"), [(col("log_assets")) - (col("log_assets_lag4"))].alias("log_assets_change_4q"), [(col("brokered_share")) - (col("brokered_share_lag4"))].alias("brokered_share_change_4q"), [(col("nim")) - (col("nim_lag4"))].alias("nim_change_4q"), when(col("__POLARS_CSER_0xce1b848ba0d03f40")).then(col("__POLARS_CSER_0xb94cb449a8d3f8eb").alias("roa").list.mean()).otherwise(null.cast(Float64)).alias("roa_mean_4q"), when(col("__POLARS_CSER_0xce1b848ba0d03f40")).then(col("__POLARS_CSER_0xb94cb449a8d3f8eb").alias("roa").list.std()).otherwise(null.cast(Float64)).alias("roa_std_4q"), when(col("__POLARS_CSER_0xc6c3387cfd762d8f")).then(col("__POLARS_CSER_0x66c7ec53f476a14c").alias("nim").list.mean()).otherwise(null.cast(Float64)).alias("nim_mean_4q"), when(col("__POLARS_CSER_0xc6c3387cfd762d8f")).then(col("__POLARS_CSER_0x66c7ec53f476a14c").alias("nim").list.std()).otherwise(null.cast(Float64)).alias("nim_std_4q"), when([([([(col("capital").is_finite().fill_null([false])) & (col("capital_lag1").is_finite().fill_null([false]))]) & (col("capital_lag2").is_finite().fill_null([false]))]) & (col("capital_lag3").is_finite().fill_null([false]))]).then(col("capital").list.concat([col("capital_lag1"), col("capital_lag2"), col("capital_lag3")]).list.min()).otherwise(null.cast(Float64)).alias("capital_min_4q"), when([([([(col("liquidity").is_finite().fill_null([false])) & (col("liquidity_lag1").is_finite().fill_null([false]))]) & (col("liquidity_lag2").is_finite().fill_null([false]))]) & (col("liquidity_lag3").is_finite().fill_null([false]))]).then(col("liquidity").list.concat([col("liquidity_lag1"), col("liquidity_lag2"), col("liquidity_lag3")]).list.min()).otherwise(null.cast(Float64)).alias("liquidity_min_4q"), when([([([(col("noncurrent").is_finite().fill_null([false])) & (col("noncurrent_lag1").is_finite().fill_null([false]))]) & (col("noncurrent_lag2").is_finite().fill_null([false]))]) & (col("noncurrent_lag3").is_finite().fill_null([false]))]).then([([([([([(0.0) + ([(1.5) * (col("noncurrent"))])]) + ([(0.5) * (col("noncurrent_lag1"))])]) + ([(-0.5) * (col("noncurrent_lag2"))])]) + ([(-1.5) * (col("noncurrent_lag3"))])]) / (5.0)]).otherwise(null.cast(Float64)).alias("noncurrent_slope_4q"), when(col("__POLARS_CSER_0xce1b848ba0d03f40")).then([([([([(0.0) + ([(col("roa")) < (0.0)].strict_cast(Float64))]) + ([(col("roa_lag1")) < (0.0)].strict_cast(Float64))]) + ([(col("roa_lag2")) < (0.0)].strict_cast(Float64))]) + ([(col("roa_lag3")) < (0.0)].strict_cast(Float64))]).otherwise(null.cast(Float64)).alias("roa_negative_count_4q")] 
+         WITH_COLUMNS:
+         [[([([(col("roa").is_finite().fill_null([false])) & (col("roa_lag1").is_finite().fill_null([false]))]) & (col("roa_lag2").is_finite().fill_null([false]))]) & (col("roa_lag3").is_finite().fill_null([false]))].alias("__POLARS_CSER_0xce1b848ba0d03f40"), col("roa").list.concat([col("roa_lag1"), col("roa_lag2"), col("roa_lag3")]).alias("__POLARS_CSER_0xb94cb449a8d3f8eb"), col("nim").list.concat([col("nim_lag1"), col("nim_lag2"), col("nim_lag3")]).alias("__POLARS_CSER_0x66c7ec53f476a14c"), [([([(col("nim").is_finite().fill_null([false])) & (col("nim_lag1").is_finite().fill_null([false]))]) & (col("nim_lag2").is_finite().fill_null([false]))]) & (col("nim_lag3").is_finite().fill_null([false]))].alias("__POLARS_CSER_0xc6c3387cfd762d8f")] 
+          simple π 53/53 ["CERT", "REPDTE", "label", ... 50 other columns]
+            LEFT JOIN:
+            LEFT PLAN ON: [col("CERT"), col("quarter_id")]
+              LEFT JOIN:
+              LEFT PLAN ON: [col("CERT"), col("quarter_id")]
+                LEFT JOIN:
+                LEFT PLAN ON: [col("CERT"), col("quarter_id")]
+                  LEFT JOIN:
+                  LEFT PLAN ON: [col("CERT"), col("quarter_id")]
+                    CACHE[id: d1f824ab-7050-4e04-a75f-eb71efe44c48]
+                       WITH_COLUMNS:
+                       [[(col("capital")) * (col("brokered_share"))].alias("capital_brokered_interaction")] 
+                        SELECT [col("CERT"), col("REPDTE"), col("quarter_id"), col("label"), col("ASSET").log([dyn float: 2.718281828459045]).alias("log_assets"), when(col("__POLARS_CSER_0xa090940af374d313")).then([(col("EQ")) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("capital"), when(col("__POLARS_CSER_0xa090940af374d313")).then([(col("DEP")) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("deposits"), when(col("__POLARS_CSER_0xa090940af374d313")).then([([(col("CHBAL")) + (col("SC"))]) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("liquidity"), when(col("__POLARS_CSER_0xa090940af374d313")).then([(col("LNLSGR")) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("loans"), when(col("__POLARS_CSER_0xf01a75c5e07bcd2e")).then([(col("NCLNLS")) / (col("LNLSGR"))]).otherwise(null.cast(Float64)).alias("noncurrent"), when(col("__POLARS_CSER_0xf01a75c5e07bcd2e")).then([(col("LNATRES")) / (col("LNLSGR"))]).otherwise(null.cast(Float64)).alias("reserves"), col("ROA").alias("roa"), [(when([(col("old_assets")) > (0.0)]).then([(col("ASSET")) / (col("old_assets"))]).otherwise(null.cast(Float64))) - (1.0)].alias("growth_assets"), [(when([(col("old_deposits")) > (0.0)]).then([(col("DEP")) / (col("old_deposits"))]).otherwise(null.cast(Float64))) - (1.0)].alias("growth_deposits"), when([(col("__POLARS_CSER_0xb1907ad80646a679")) & ([(col("BRO")) >= (0.0)])]).then([(col("BRO")) / (col("DEP"))]).otherwise(null.cast(Float64)).alias("brokered_share"), when([(col("__POLARS_CSER_0xb1907ad80646a679")) & ([(col("DEPDOM")) >= (0.0)])]).then([(col("DEPDOM")) / (col("DEP"))]).otherwise(null.cast(Float64)).alias("domestic_deposit_share"), when([(col("__POLARS_CSER_0xa090940af374d313")) & ([(col("SC")) >= (0.0)])]).then([(col("SC")) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("securities_to_assets"), when([(col("__POLARS_CSER_0xa090940af374d313")) & ([(col("CHBAL")) >= (0.0)])]).then([(col("CHBAL")) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("cash_to_assets"), when(col("__POLARS_CSER_0xa090940af374d313")).then([(col("LNLSNET")) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("net_loans_to_assets"), when([(col("__POLARS_CSER_0xf01a75c5e07bcd2e")) & ([(col("LNRE")) >= (0.0)])]).then([(col("LNRE")) / (col("LNLSGR"))]).otherwise(null.cast(Float64)).alias("real_estate_share"), when([(col("__POLARS_CSER_0xf01a75c5e07bcd2e")) & ([(col("LNCI")) >= (0.0)])]).then([(col("LNCI")) / (col("LNLSGR"))]).otherwise(null.cast(Float64)).alias("commercial_loan_share"), when([(col("__POLARS_CSER_0xf01a75c5e07bcd2e")) & ([(col("LNCON")) >= (0.0)])]).then([(col("LNCON")) / (col("LNLSGR"))]).otherwise(null.cast(Float64)).alias("consumer_loan_share"), when([(col("__POLARS_CSER_0xa090940af374d313")) & ([(col("ORE")) >= (0.0)])]).then([(col("ORE")) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("repossessed_to_assets"), when([(col("__POLARS_CSER_0xa090940af374d313")) & ([(col("P3ASSET")) >= (0.0)])]).then([(col("P3ASSET")) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("past_due_30_89_to_assets"), when([(col("__POLARS_CSER_0xa090940af374d313")) & ([(col("P9ASSET")) >= (0.0)])]).then([(col("P9ASSET")) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("past_due_90_to_assets"), when([(col("__POLARS_CSER_0xa090940af374d313")) & ([(col("NAASSET")) >= (0.0)])]).then([(col("NAASSET")) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("nonaccrual_to_assets"), col("NIMY").alias("nim"), col("RBC1AAJ").alias("tier1_leverage"), col("RBCRWAJ").alias("total_risk_capital")]
+                           WITH_COLUMNS:
+                           [[(col("DEP")) > (0.0)].alias("__POLARS_CSER_0xb1907ad80646a679"), [(col("LNLSGR")) > (0.0)].alias("__POLARS_CSER_0xf01a75c5e07bcd2e"), [(col("ASSET")) > (0.0)].alias("__POLARS_CSER_0xa090940af374d313")] 
+                            simple π 28/28 ["CERT", "REPDTE", "quarter_id", ... 25 other columns]
+                              LEFT JOIN:
+                              LEFT PLAN ON: [col("CERT"), col("quarter_id")]
+                                 WITH_COLUMNS:
+                                 [[([(col("failed_on")) > (col("report_on"))]) & ([(col("failed_on")) <= (col("horizon"))])].fill_null([false]).strict_cast(Int8).alias("label")] 
+                                  simple π 28/28 ["CERT", "REPDTE", "ASSET", ... 25 other columns]
+                                    FILTER [(col("after_structural_exit").not()) & (col("after_failure").not())]
+                                    FROM
+                                       WITH_COLUMNS:
+                                       [[(col("failed_on")) <= (col("report_on"))].fill_null([false]).alias("after_failure"), [(col("exit_on")) < (col("report_on"))].fill_null([false]).alias("after_structural_exit"), col("report_on").dt.offset_by(["1y"]).alias("horizon"), [([(col("report_on").dt.year()) * (4)]) + (col("report_on").dt.quarter().cast(Int32))].alias("quarter_id")] 
+                                        simple π 27/27 ["CERT", "REPDTE", "ASSET", ... 24 other columns]
+                                          LEFT JOIN:
+                                          LEFT PLAN ON: [col("CERT")]
+                                            LEFT JOIN:
+                                            LEFT PLAN ON: [col("CERT")]
+                                               WITH_COLUMNS:
+                                               [col("REPDTE").str.strptime(["raise"]).alias("report_on")] 
+                                                Parquet SCAN [work/bft65b_notebook_vi/financials.parquet]
+                                                PROJECT 24/33 COLUMNS
+                                                SELECTION: [(col("REPDTE")) <= ("20250630")]
+                                                ESTIMATED ROWS: 1682616
+                                            RIGHT PLAN ON: [col("CERT")]
+                                              SELECT [col("CERT"), col("failed_on").strict_cast(Date)]
+                                                Parquet SCAN [work/bft65b_notebook_vi/failure_events.parquet]
+                                                PROJECT 2/10 COLUMNS
+                                                ESTIMATED ROWS: 3036
+                                            END LEFT JOIN
+                                          RIGHT PLAN ON: [col("CERT")]
+                                            SELECT [col("CERT"), col("exit_on").strict_cast(Date)]
+                                              Parquet SCAN [work/bft65b_notebook_vi/exits.parquet]
+                                              PROJECT 2/3 COLUMNS
+                                              ESTIMATED ROWS: 27835
+                                          END LEFT JOIN
+                              RIGHT PLAN ON: [col("CERT"), col("quarter_id")]
+                                SELECT [col("CERT"), [(col("quarter_id")) + (4)], col("ASSET").alias("old_assets"), col("DEP").alias("old_deposits")]
+                                  simple π 4/4 ["CERT", "quarter_id", "ASSET", ... 1 other column]
+                                    FILTER [(col("after_structural_exit").not()) & (col("after_failure").not())]
+                                    FROM
+                                       WITH_COLUMNS:
+                                       [[(col("failed_on")) <= (col("report_on"))].fill_null([false]).alias("after_failure"), [(col("exit_on")) < (col("report_on"))].fill_null([false]).alias("after_structural_exit"), [([(col("report_on").dt.year()) * (4)]) + (col("report_on").dt.quarter().cast(Int32))].alias("quarter_id")] 
+                                        simple π 6/6 ["CERT", "ASSET", "DEP", ... 3 other columns]
+                                          LEFT JOIN:
+                                          LEFT PLAN ON: [col("CERT")]
+                                            simple π 5/5 ["CERT", "ASSET", "DEP", ... 2 other columns]
+                                              LEFT JOIN:
+                                              LEFT PLAN ON: [col("CERT")]
+                                                 WITH_COLUMNS:
+                                                 [col("REPDTE").str.strptime(["raise"]).alias("report_on")] 
+                                                  Parquet SCAN [work/bft65b_notebook_vi/financials.parquet]
+                                                  PROJECT 4/33 COLUMNS
+                                                  SELECTION: [(col("REPDTE")) <= ("20250630")]
+                                                  ESTIMATED ROWS: 1682616
+                                              RIGHT PLAN ON: [col("CERT")]
+                                                SELECT [col("CERT"), col("failed_on").strict_cast(Date)]
+                                                  Parquet SCAN [work/bft65b_notebook_vi/failure_events.parquet]
+                                                  PROJECT 2/10 COLUMNS
+                                                  ESTIMATED ROWS: 3036
+                                              END LEFT JOIN
+                                          RIGHT PLAN ON: [col("CERT")]
+                                            SELECT [col("CERT"), col("exit_on").strict_cast(Date)]
+                                              Parquet SCAN [work/bft65b_notebook_vi/exits.parquet]
+                                              PROJECT 2/3 COLUMNS
+                                              ESTIMATED ROWS: 27835
+                                          END LEFT JOIN
+                              END LEFT JOIN
+                  RIGHT PLAN ON: [col("CERT"), col("quarter_id")]
+                    SELECT [col("CERT"), [(col("quarter_id")) + (1)], col("capital").alias("capital_lag1"), col("liquidity").alias("liquidity_lag1"), col("noncurrent").alias("noncurrent_lag1"), col("roa").alias("roa_lag1"), col("log_assets").alias("log_assets_lag1"), col("brokered_share").alias("brokered_share_lag1"), col("nim").alias("nim_lag1")]
+                      simple π 9/9 ["CERT", "quarter_id", ... 7 other columns]
+                        CACHE[id: d1f824ab-7050-4e04-a75f-eb71efe44c48]
+                           WITH_COLUMNS:
+                           [[(col("capital")) * (col("brokered_share"))].alias("capital_brokered_interaction")] 
+                            SELECT [col("CERT"), col("REPDTE"), col("quarter_id"), col("label"), col("ASSET").log([dyn float: 2.718281828459045]).alias("log_assets"), when(col("__POLARS_CSER_0xa090940af374d313")).then([(col("EQ")) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("capital"), when(col("__POLARS_CSER_0xa090940af374d313")).then([(col("DEP")) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("deposits"), when(col("__POLARS_CSER_0xa090940af374d313")).then([([(col("CHBAL")) + (col("SC"))]) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("liquidity"), when(col("__POLARS_CSER_0xa090940af374d313")).then([(col("LNLSGR")) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("loans"), when(col("__POLARS_CSER_0xf01a75c5e07bcd2e")).then([(col("NCLNLS")) / (col("LNLSGR"))]).otherwise(null.cast(Float64)).alias("noncurrent"), when(col("__POLARS_CSER_0xf01a75c5e07bcd2e")).then([(col("LNATRES")) / (col("LNLSGR"))]).otherwise(null.cast(Float64)).alias("reserves"), col("ROA").alias("roa"), [(when([(col("old_assets")) > (0.0)]).then([(col("ASSET")) / (col("old_assets"))]).otherwise(null.cast(Float64))) - (1.0)].alias("growth_assets"), [(when([(col("old_deposits")) > (0.0)]).then([(col("DEP")) / (col("old_deposits"))]).otherwise(null.cast(Float64))) - (1.0)].alias("growth_deposits"), when([(col("__POLARS_CSER_0xb1907ad80646a679")) & ([(col("BRO")) >= (0.0)])]).then([(col("BRO")) / (col("DEP"))]).otherwise(null.cast(Float64)).alias("brokered_share"), when([(col("__POLARS_CSER_0xb1907ad80646a679")) & ([(col("DEPDOM")) >= (0.0)])]).then([(col("DEPDOM")) / (col("DEP"))]).otherwise(null.cast(Float64)).alias("domestic_deposit_share"), when([(col("__POLARS_CSER_0xa090940af374d313")) & ([(col("SC")) >= (0.0)])]).then([(col("SC")) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("securities_to_assets"), when([(col("__POLARS_CSER_0xa090940af374d313")) & ([(col("CHBAL")) >= (0.0)])]).then([(col("CHBAL")) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("cash_to_assets"), when(col("__POLARS_CSER_0xa090940af374d313")).then([(col("LNLSNET")) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("net_loans_to_assets"), when([(col("__POLARS_CSER_0xf01a75c5e07bcd2e")) & ([(col("LNRE")) >= (0.0)])]).then([(col("LNRE")) / (col("LNLSGR"))]).otherwise(null.cast(Float64)).alias("real_estate_share"), when([(col("__POLARS_CSER_0xf01a75c5e07bcd2e")) & ([(col("LNCI")) >= (0.0)])]).then([(col("LNCI")) / (col("LNLSGR"))]).otherwise(null.cast(Float64)).alias("commercial_loan_share"), when([(col("__POLARS_CSER_0xf01a75c5e07bcd2e")) & ([(col("LNCON")) >= (0.0)])]).then([(col("LNCON")) / (col("LNLSGR"))]).otherwise(null.cast(Float64)).alias("consumer_loan_share"), when([(col("__POLARS_CSER_0xa090940af374d313")) & ([(col("ORE")) >= (0.0)])]).then([(col("ORE")) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("repossessed_to_assets"), when([(col("__POLARS_CSER_0xa090940af374d313")) & ([(col("P3ASSET")) >= (0.0)])]).then([(col("P3ASSET")) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("past_due_30_89_to_assets"), when([(col("__POLARS_CSER_0xa090940af374d313")) & ([(col("P9ASSET")) >= (0.0)])]).then([(col("P9ASSET")) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("past_due_90_to_assets"), when([(col("__POLARS_CSER_0xa090940af374d313")) & ([(col("NAASSET")) >= (0.0)])]).then([(col("NAASSET")) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("nonaccrual_to_assets"), col("NIMY").alias("nim"), col("RBC1AAJ").alias("tier1_leverage"), col("RBCRWAJ").alias("total_risk_capital")]
+                               WITH_COLUMNS:
+                               [[(col("DEP")) > (0.0)].alias("__POLARS_CSER_0xb1907ad80646a679"), [(col("LNLSGR")) > (0.0)].alias("__POLARS_CSER_0xf01a75c5e07bcd2e"), [(col("ASSET")) > (0.0)].alias("__POLARS_CSER_0xa090940af374d313")] 
+                                simple π 28/28 ["CERT", "REPDTE", "quarter_id", ... 25 other columns]
+                                  LEFT JOIN:
+                                  LEFT PLAN ON: [col("CERT"), col("quarter_id")]
+                                     WITH_COLUMNS:
+                                     [[([(col("failed_on")) > (col("report_on"))]) & ([(col("failed_on")) <= (col("horizon"))])].fill_null([false]).strict_cast(Int8).alias("label")] 
+                                      simple π 28/28 ["CERT", "REPDTE", "ASSET", ... 25 other columns]
+                                        FILTER [(col("after_structural_exit").not()) & (col("after_failure").not())]
+                                        FROM
+                                           WITH_COLUMNS:
+                                           [[(col("failed_on")) <= (col("report_on"))].fill_null([false]).alias("after_failure"), [(col("exit_on")) < (col("report_on"))].fill_null([false]).alias("after_structural_exit"), col("report_on").dt.offset_by(["1y"]).alias("horizon"), [([(col("report_on").dt.year()) * (4)]) + (col("report_on").dt.quarter().cast(Int32))].alias("quarter_id")] 
+                                            simple π 27/27 ["CERT", "REPDTE", "ASSET", ... 24 other columns]
+                                              LEFT JOIN:
+                                              LEFT PLAN ON: [col("CERT")]
+                                                LEFT JOIN:
+                                                LEFT PLAN ON: [col("CERT")]
+                                                   WITH_COLUMNS:
+                                                   [col("REPDTE").str.strptime(["raise"]).alias("report_on")] 
+                                                    Parquet SCAN [work/bft65b_notebook_vi/financials.parquet]
+                                                    PROJECT 24/33 COLUMNS
+                                                    SELECTION: [(col("REPDTE")) <= ("20250630")]
+                                                    ESTIMATED ROWS: 1682616
+                                                RIGHT PLAN ON: [col("CERT")]
+                                                  SELECT [col("CERT"), col("failed_on").strict_cast(Date)]
+                                                    Parquet SCAN [work/bft65b_notebook_vi/failure_events.parquet]
+                                                    PROJECT 2/10 COLUMNS
+                                                    ESTIMATED ROWS: 3036
+                                                END LEFT JOIN
+                                              RIGHT PLAN ON: [col("CERT")]
+                                                SELECT [col("CERT"), col("exit_on").strict_cast(Date)]
+                                                  Parquet SCAN [work/bft65b_notebook_vi/exits.parquet]
+                                                  PROJECT 2/3 COLUMNS
+                                                  ESTIMATED ROWS: 27835
+                                              END LEFT JOIN
+                                  RIGHT PLAN ON: [col("CERT"), col("quarter_id")]
+                                    SELECT [col("CERT"), [(col("quarter_id")) + (4)], col("ASSET").alias("old_assets"), col("DEP").alias("old_deposits")]
+                                      simple π 4/4 ["CERT", "quarter_id", "ASSET", ... 1 other column]
+                                        FILTER [(col("after_structural_exit").not()) & (col("after_failure").not())]
+                                        FROM
+                                           WITH_COLUMNS:
+                                           [[(col("failed_on")) <= (col("report_on"))].fill_null([false]).alias("after_failure"), [(col("exit_on")) < (col("report_on"))].fill_null([false]).alias("after_structural_exit"), [([(col("report_on").dt.year()) * (4)]) + (col("report_on").dt.quarter().cast(Int32))].alias("quarter_id")] 
+                                            simple π 6/6 ["CERT", "ASSET", "DEP", ... 3 other columns]
+                                              LEFT JOIN:
+                                              LEFT PLAN ON: [col("CERT")]
+                                                simple π 5/5 ["CERT", "ASSET", "DEP", ... 2 other columns]
+                                                  LEFT JOIN:
+                                                  LEFT PLAN ON: [col("CERT")]
+                                                     WITH_COLUMNS:
+                                                     [col("REPDTE").str.strptime(["raise"]).alias("report_on")] 
+                                                      Parquet SCAN [work/bft65b_notebook_vi/financials.parquet]
+                                                      PROJECT 4/33 COLUMNS
+                                                      SELECTION: [(col("REPDTE")) <= ("20250630")]
+                                                      ESTIMATED ROWS: 1682616
+                                                  RIGHT PLAN ON: [col("CERT")]
+                                                    SELECT [col("CERT"), col("failed_on").strict_cast(Date)]
+                                                      Parquet SCAN [work/bft65b_notebook_vi/failure_events.parquet]
+                                                      PROJECT 2/10 COLUMNS
+                                                      ESTIMATED ROWS: 3036
+                                                  END LEFT JOIN
+                                              RIGHT PLAN ON: [col("CERT")]
+                                                SELECT [col("CERT"), col("exit_on").strict_cast(Date)]
+                                                  Parquet SCAN [work/bft65b_notebook_vi/exits.parquet]
+                                                  PROJECT 2/3 COLUMNS
+                                                  ESTIMATED ROWS: 27835
+                                              END LEFT JOIN
+                                  END LEFT JOIN
+                  END LEFT JOIN
+                RIGHT PLAN ON: [col("CERT"), col("quarter_id")]
+                  SELECT [col("CERT"), [(col("quarter_id")) + (2)], col("roa").alias("roa_lag2"), col("nim").alias("nim_lag2"), col("capital").alias("capital_lag2"), col("liquidity").alias("liquidity_lag2"), col("noncurrent").alias("noncurrent_lag2")]
+                    simple π 7/7 ["CERT", "quarter_id", "roa", ... 4 other columns]
+                      CACHE[id: d1f824ab-7050-4e04-a75f-eb71efe44c48]
+                         WITH_COLUMNS:
+                         [[(col("capital")) * (col("brokered_share"))].alias("capital_brokered_interaction")] 
+                          SELECT [col("CERT"), col("REPDTE"), col("quarter_id"), col("label"), col("ASSET").log([dyn float: 2.718281828459045]).alias("log_assets"), when(col("__POLARS_CSER_0xa090940af374d313")).then([(col("EQ")) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("capital"), when(col("__POLARS_CSER_0xa090940af374d313")).then([(col("DEP")) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("deposits"), when(col("__POLARS_CSER_0xa090940af374d313")).then([([(col("CHBAL")) + (col("SC"))]) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("liquidity"), when(col("__POLARS_CSER_0xa090940af374d313")).then([(col("LNLSGR")) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("loans"), when(col("__POLARS_CSER_0xf01a75c5e07bcd2e")).then([(col("NCLNLS")) / (col("LNLSGR"))]).otherwise(null.cast(Float64)).alias("noncurrent"), when(col("__POLARS_CSER_0xf01a75c5e07bcd2e")).then([(col("LNATRES")) / (col("LNLSGR"))]).otherwise(null.cast(Float64)).alias("reserves"), col("ROA").alias("roa"), [(when([(col("old_assets")) > (0.0)]).then([(col("ASSET")) / (col("old_assets"))]).otherwise(null.cast(Float64))) - (1.0)].alias("growth_assets"), [(when([(col("old_deposits")) > (0.0)]).then([(col("DEP")) / (col("old_deposits"))]).otherwise(null.cast(Float64))) - (1.0)].alias("growth_deposits"), when([(col("__POLARS_CSER_0xb1907ad80646a679")) & ([(col("BRO")) >= (0.0)])]).then([(col("BRO")) / (col("DEP"))]).otherwise(null.cast(Float64)).alias("brokered_share"), when([(col("__POLARS_CSER_0xb1907ad80646a679")) & ([(col("DEPDOM")) >= (0.0)])]).then([(col("DEPDOM")) / (col("DEP"))]).otherwise(null.cast(Float64)).alias("domestic_deposit_share"), when([(col("__POLARS_CSER_0xa090940af374d313")) & ([(col("SC")) >= (0.0)])]).then([(col("SC")) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("securities_to_assets"), when([(col("__POLARS_CSER_0xa090940af374d313")) & ([(col("CHBAL")) >= (0.0)])]).then([(col("CHBAL")) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("cash_to_assets"), when(col("__POLARS_CSER_0xa090940af374d313")).then([(col("LNLSNET")) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("net_loans_to_assets"), when([(col("__POLARS_CSER_0xf01a75c5e07bcd2e")) & ([(col("LNRE")) >= (0.0)])]).then([(col("LNRE")) / (col("LNLSGR"))]).otherwise(null.cast(Float64)).alias("real_estate_share"), when([(col("__POLARS_CSER_0xf01a75c5e07bcd2e")) & ([(col("LNCI")) >= (0.0)])]).then([(col("LNCI")) / (col("LNLSGR"))]).otherwise(null.cast(Float64)).alias("commercial_loan_share"), when([(col("__POLARS_CSER_0xf01a75c5e07bcd2e")) & ([(col("LNCON")) >= (0.0)])]).then([(col("LNCON")) / (col("LNLSGR"))]).otherwise(null.cast(Float64)).alias("consumer_loan_share"), when([(col("__POLARS_CSER_0xa090940af374d313")) & ([(col("ORE")) >= (0.0)])]).then([(col("ORE")) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("repossessed_to_assets"), when([(col("__POLARS_CSER_0xa090940af374d313")) & ([(col("P3ASSET")) >= (0.0)])]).then([(col("P3ASSET")) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("past_due_30_89_to_assets"), when([(col("__POLARS_CSER_0xa090940af374d313")) & ([(col("P9ASSET")) >= (0.0)])]).then([(col("P9ASSET")) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("past_due_90_to_assets"), when([(col("__POLARS_CSER_0xa090940af374d313")) & ([(col("NAASSET")) >= (0.0)])]).then([(col("NAASSET")) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("nonaccrual_to_assets"), col("NIMY").alias("nim"), col("RBC1AAJ").alias("tier1_leverage"), col("RBCRWAJ").alias("total_risk_capital")]
+                             WITH_COLUMNS:
+                             [[(col("DEP")) > (0.0)].alias("__POLARS_CSER_0xb1907ad80646a679"), [(col("LNLSGR")) > (0.0)].alias("__POLARS_CSER_0xf01a75c5e07bcd2e"), [(col("ASSET")) > (0.0)].alias("__POLARS_CSER_0xa090940af374d313")] 
+                              simple π 28/28 ["CERT", "REPDTE", "quarter_id", ... 25 other columns]
+                                LEFT JOIN:
+                                LEFT PLAN ON: [col("CERT"), col("quarter_id")]
+                                   WITH_COLUMNS:
+                                   [[([(col("failed_on")) > (col("report_on"))]) & ([(col("failed_on")) <= (col("horizon"))])].fill_null([false]).strict_cast(Int8).alias("label")] 
+                                    simple π 28/28 ["CERT", "REPDTE", "ASSET", ... 25 other columns]
+                                      FILTER [(col("after_structural_exit").not()) & (col("after_failure").not())]
+                                      FROM
+                                         WITH_COLUMNS:
+                                         [[(col("failed_on")) <= (col("report_on"))].fill_null([false]).alias("after_failure"), [(col("exit_on")) < (col("report_on"))].fill_null([false]).alias("after_structural_exit"), col("report_on").dt.offset_by(["1y"]).alias("horizon"), [([(col("report_on").dt.year()) * (4)]) + (col("report_on").dt.quarter().cast(Int32))].alias("quarter_id")] 
+                                          simple π 27/27 ["CERT", "REPDTE", "ASSET", ... 24 other columns]
+                                            LEFT JOIN:
+                                            LEFT PLAN ON: [col("CERT")]
+                                              LEFT JOIN:
+                                              LEFT PLAN ON: [col("CERT")]
+                                                 WITH_COLUMNS:
+                                                 [col("REPDTE").str.strptime(["raise"]).alias("report_on")] 
+                                                  Parquet SCAN [work/bft65b_notebook_vi/financials.parquet]
+                                                  PROJECT 24/33 COLUMNS
+                                                  SELECTION: [(col("REPDTE")) <= ("20250630")]
+                                                  ESTIMATED ROWS: 1682616
+                                              RIGHT PLAN ON: [col("CERT")]
+                                                SELECT [col("CERT"), col("failed_on").strict_cast(Date)]
+                                                  Parquet SCAN [work/bft65b_notebook_vi/failure_events.parquet]
+                                                  PROJECT 2/10 COLUMNS
+                                                  ESTIMATED ROWS: 3036
+                                              END LEFT JOIN
+                                            RIGHT PLAN ON: [col("CERT")]
+                                              SELECT [col("CERT"), col("exit_on").strict_cast(Date)]
+                                                Parquet SCAN [work/bft65b_notebook_vi/exits.parquet]
+                                                PROJECT 2/3 COLUMNS
+                                                ESTIMATED ROWS: 27835
+                                            END LEFT JOIN
+                                RIGHT PLAN ON: [col("CERT"), col("quarter_id")]
+                                  SELECT [col("CERT"), [(col("quarter_id")) + (4)], col("ASSET").alias("old_assets"), col("DEP").alias("old_deposits")]
+                                    simple π 4/4 ["CERT", "quarter_id", "ASSET", ... 1 other column]
+                                      FILTER [(col("after_structural_exit").not()) & (col("after_failure").not())]
+                                      FROM
+                                         WITH_COLUMNS:
+                                         [[(col("failed_on")) <= (col("report_on"))].fill_null([false]).alias("after_failure"), [(col("exit_on")) < (col("report_on"))].fill_null([false]).alias("after_structural_exit"), [([(col("report_on").dt.year()) * (4)]) + (col("report_on").dt.quarter().cast(Int32))].alias("quarter_id")] 
+                                          simple π 6/6 ["CERT", "ASSET", "DEP", ... 3 other columns]
+                                            LEFT JOIN:
+                                            LEFT PLAN ON: [col("CERT")]
+                                              simple π 5/5 ["CERT", "ASSET", "DEP", ... 2 other columns]
+                                                LEFT JOIN:
+                                                LEFT PLAN ON: [col("CERT")]
+                                                   WITH_COLUMNS:
+                                                   [col("REPDTE").str.strptime(["raise"]).alias("report_on")] 
+                                                    Parquet SCAN [work/bft65b_notebook_vi/financials.parquet]
+                                                    PROJECT 4/33 COLUMNS
+                                                    SELECTION: [(col("REPDTE")) <= ("20250630")]
+                                                    ESTIMATED ROWS: 1682616
+                                                RIGHT PLAN ON: [col("CERT")]
+                                                  SELECT [col("CERT"), col("failed_on").strict_cast(Date)]
+                                                    Parquet SCAN [work/bft65b_notebook_vi/failure_events.parquet]
+                                                    PROJECT 2/10 COLUMNS
+                                                    ESTIMATED ROWS: 3036
+                                                END LEFT JOIN
+                                            RIGHT PLAN ON: [col("CERT")]
+                                              SELECT [col("CERT"), col("exit_on").strict_cast(Date)]
+                                                Parquet SCAN [work/bft65b_notebook_vi/exits.parquet]
+                                                PROJECT 2/3 COLUMNS
+                                                ESTIMATED ROWS: 27835
+                                            END LEFT JOIN
+                                END LEFT JOIN
+                END LEFT JOIN
+              RIGHT PLAN ON: [col("CERT"), col("quarter_id")]
+                SELECT [col("CERT"), [(col("quarter_id")) + (3)], col("roa").alias("roa_lag3"), col("nim").alias("nim_lag3"), col("capital").alias("capital_lag3"), col("liquidity").alias("liquidity_lag3"), col("noncurrent").alias("noncurrent_lag3")]
+                  simple π 7/7 ["CERT", "quarter_id", "roa", ... 4 other columns]
+                    CACHE[id: d1f824ab-7050-4e04-a75f-eb71efe44c48]
+                       WITH_COLUMNS:
+                       [[(col("capital")) * (col("brokered_share"))].alias("capital_brokered_interaction")] 
+                        SELECT [col("CERT"), col("REPDTE"), col("quarter_id"), col("label"), col("ASSET").log([dyn float: 2.718281828459045]).alias("log_assets"), when(col("__POLARS_CSER_0xa090940af374d313")).then([(col("EQ")) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("capital"), when(col("__POLARS_CSER_0xa090940af374d313")).then([(col("DEP")) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("deposits"), when(col("__POLARS_CSER_0xa090940af374d313")).then([([(col("CHBAL")) + (col("SC"))]) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("liquidity"), when(col("__POLARS_CSER_0xa090940af374d313")).then([(col("LNLSGR")) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("loans"), when(col("__POLARS_CSER_0xf01a75c5e07bcd2e")).then([(col("NCLNLS")) / (col("LNLSGR"))]).otherwise(null.cast(Float64)).alias("noncurrent"), when(col("__POLARS_CSER_0xf01a75c5e07bcd2e")).then([(col("LNATRES")) / (col("LNLSGR"))]).otherwise(null.cast(Float64)).alias("reserves"), col("ROA").alias("roa"), [(when([(col("old_assets")) > (0.0)]).then([(col("ASSET")) / (col("old_assets"))]).otherwise(null.cast(Float64))) - (1.0)].alias("growth_assets"), [(when([(col("old_deposits")) > (0.0)]).then([(col("DEP")) / (col("old_deposits"))]).otherwise(null.cast(Float64))) - (1.0)].alias("growth_deposits"), when([(col("__POLARS_CSER_0xb1907ad80646a679")) & ([(col("BRO")) >= (0.0)])]).then([(col("BRO")) / (col("DEP"))]).otherwise(null.cast(Float64)).alias("brokered_share"), when([(col("__POLARS_CSER_0xb1907ad80646a679")) & ([(col("DEPDOM")) >= (0.0)])]).then([(col("DEPDOM")) / (col("DEP"))]).otherwise(null.cast(Float64)).alias("domestic_deposit_share"), when([(col("__POLARS_CSER_0xa090940af374d313")) & ([(col("SC")) >= (0.0)])]).then([(col("SC")) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("securities_to_assets"), when([(col("__POLARS_CSER_0xa090940af374d313")) & ([(col("CHBAL")) >= (0.0)])]).then([(col("CHBAL")) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("cash_to_assets"), when(col("__POLARS_CSER_0xa090940af374d313")).then([(col("LNLSNET")) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("net_loans_to_assets"), when([(col("__POLARS_CSER_0xf01a75c5e07bcd2e")) & ([(col("LNRE")) >= (0.0)])]).then([(col("LNRE")) / (col("LNLSGR"))]).otherwise(null.cast(Float64)).alias("real_estate_share"), when([(col("__POLARS_CSER_0xf01a75c5e07bcd2e")) & ([(col("LNCI")) >= (0.0)])]).then([(col("LNCI")) / (col("LNLSGR"))]).otherwise(null.cast(Float64)).alias("commercial_loan_share"), when([(col("__POLARS_CSER_0xf01a75c5e07bcd2e")) & ([(col("LNCON")) >= (0.0)])]).then([(col("LNCON")) / (col("LNLSGR"))]).otherwise(null.cast(Float64)).alias("consumer_loan_share"), when([(col("__POLARS_CSER_0xa090940af374d313")) & ([(col("ORE")) >= (0.0)])]).then([(col("ORE")) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("repossessed_to_assets"), when([(col("__POLARS_CSER_0xa090940af374d313")) & ([(col("P3ASSET")) >= (0.0)])]).then([(col("P3ASSET")) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("past_due_30_89_to_assets"), when([(col("__POLARS_CSER_0xa090940af374d313")) & ([(col("P9ASSET")) >= (0.0)])]).then([(col("P9ASSET")) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("past_due_90_to_assets"), when([(col("__POLARS_CSER_0xa090940af374d313")) & ([(col("NAASSET")) >= (0.0)])]).then([(col("NAASSET")) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("nonaccrual_to_assets"), col("NIMY").alias("nim"), col("RBC1AAJ").alias("tier1_leverage"), col("RBCRWAJ").alias("total_risk_capital")]
+                           WITH_COLUMNS:
+                           [[(col("DEP")) > (0.0)].alias("__POLARS_CSER_0xb1907ad80646a679"), [(col("LNLSGR")) > (0.0)].alias("__POLARS_CSER_0xf01a75c5e07bcd2e"), [(col("ASSET")) > (0.0)].alias("__POLARS_CSER_0xa090940af374d313")] 
+                            simple π 28/28 ["CERT", "REPDTE", "quarter_id", ... 25 other columns]
+                              LEFT JOIN:
+                              LEFT PLAN ON: [col("CERT"), col("quarter_id")]
+                                 WITH_COLUMNS:
+                                 [[([(col("failed_on")) > (col("report_on"))]) & ([(col("failed_on")) <= (col("horizon"))])].fill_null([false]).strict_cast(Int8).alias("label")] 
+                                  simple π 28/28 ["CERT", "REPDTE", "ASSET", ... 25 other columns]
+                                    FILTER [(col("after_structural_exit").not()) & (col("after_failure").not())]
+                                    FROM
+                                       WITH_COLUMNS:
+                                       [[(col("failed_on")) <= (col("report_on"))].fill_null([false]).alias("after_failure"), [(col("exit_on")) < (col("report_on"))].fill_null([false]).alias("after_structural_exit"), col("report_on").dt.offset_by(["1y"]).alias("horizon"), [([(col("report_on").dt.year()) * (4)]) + (col("report_on").dt.quarter().cast(Int32))].alias("quarter_id")] 
+                                        simple π 27/27 ["CERT", "REPDTE", "ASSET", ... 24 other columns]
+                                          LEFT JOIN:
+                                          LEFT PLAN ON: [col("CERT")]
+                                            LEFT JOIN:
+                                            LEFT PLAN ON: [col("CERT")]
+                                               WITH_COLUMNS:
+                                               [col("REPDTE").str.strptime(["raise"]).alias("report_on")] 
+                                                Parquet SCAN [work/bft65b_notebook_vi/financials.parquet]
+                                                PROJECT 24/33 COLUMNS
+                                                SELECTION: [(col("REPDTE")) <= ("20250630")]
+                                                ESTIMATED ROWS: 1682616
+                                            RIGHT PLAN ON: [col("CERT")]
+                                              SELECT [col("CERT"), col("failed_on").strict_cast(Date)]
+                                                Parquet SCAN [work/bft65b_notebook_vi/failure_events.parquet]
+                                                PROJECT 2/10 COLUMNS
+                                                ESTIMATED ROWS: 3036
+                                            END LEFT JOIN
+                                          RIGHT PLAN ON: [col("CERT")]
+                                            SELECT [col("CERT"), col("exit_on").strict_cast(Date)]
+                                              Parquet SCAN [work/bft65b_notebook_vi/exits.parquet]
+                                              PROJECT 2/3 COLUMNS
+                                              ESTIMATED ROWS: 27835
+                                          END LEFT JOIN
+                              RIGHT PLAN ON: [col("CERT"), col("quarter_id")]
+                                SELECT [col("CERT"), [(col("quarter_id")) + (4)], col("ASSET").alias("old_assets"), col("DEP").alias("old_deposits")]
+                                  simple π 4/4 ["CERT", "quarter_id", "ASSET", ... 1 other column]
+                                    FILTER [(col("after_structural_exit").not()) & (col("after_failure").not())]
+                                    FROM
+                                       WITH_COLUMNS:
+                                       [[(col("failed_on")) <= (col("report_on"))].fill_null([false]).alias("after_failure"), [(col("exit_on")) < (col("report_on"))].fill_null([false]).alias("after_structural_exit"), [([(col("report_on").dt.year()) * (4)]) + (col("report_on").dt.quarter().cast(Int32))].alias("quarter_id")] 
+                                        simple π 6/6 ["CERT", "ASSET", "DEP", ... 3 other columns]
+                                          LEFT JOIN:
+                                          LEFT PLAN ON: [col("CERT")]
+                                            simple π 5/5 ["CERT", "ASSET", "DEP", ... 2 other columns]
+                                              LEFT JOIN:
+                                              LEFT PLAN ON: [col("CERT")]
+                                                 WITH_COLUMNS:
+                                                 [col("REPDTE").str.strptime(["raise"]).alias("report_on")] 
+                                                  Parquet SCAN [work/bft65b_notebook_vi/financials.parquet]
+                                                  PROJECT 4/33 COLUMNS
+                                                  SELECTION: [(col("REPDTE")) <= ("20250630")]
+                                                  ESTIMATED ROWS: 1682616
+                                              RIGHT PLAN ON: [col("CERT")]
+                                                SELECT [col("CERT"), col("failed_on").strict_cast(Date)]
+                                                  Parquet SCAN [work/bft65b_notebook_vi/failure_events.parquet]
+                                                  PROJECT 2/10 COLUMNS
+                                                  ESTIMATED ROWS: 3036
+                                              END LEFT JOIN
+                                          RIGHT PLAN ON: [col("CERT")]
+                                            SELECT [col("CERT"), col("exit_on").strict_cast(Date)]
+                                              Parquet SCAN [work/bft65b_notebook_vi/exits.parquet]
+                                              PROJECT 2/3 COLUMNS
+                                              ESTIMATED ROWS: 27835
+                                          END LEFT JOIN
+                              END LEFT JOIN
+              END LEFT JOIN
+            RIGHT PLAN ON: [col("CERT"), col("quarter_id")]
+              SELECT [col("CERT"), [(col("quarter_id")) + (4)], col("capital").alias("capital_lag4"), col("liquidity").alias("liquidity_lag4"), col("noncurrent").alias("noncurrent_lag4"), col("roa").alias("roa_lag4"), col("log_assets").alias("log_assets_lag4"), col("brokered_share").alias("brokered_share_lag4"), col("nim").alias("nim_lag4")]
+                simple π 9/9 ["CERT", "quarter_id", ... 7 other columns]
+                  CACHE[id: d1f824ab-7050-4e04-a75f-eb71efe44c48]
+                     WITH_COLUMNS:
+                     [[(col("capital")) * (col("brokered_share"))].alias("capital_brokered_interaction")] 
+                      SELECT [col("CERT"), col("REPDTE"), col("quarter_id"), col("label"), col("ASSET").log([dyn float: 2.718281828459045]).alias("log_assets"), when(col("__POLARS_CSER_0xa090940af374d313")).then([(col("EQ")) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("capital"), when(col("__POLARS_CSER_0xa090940af374d313")).then([(col("DEP")) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("deposits"), when(col("__POLARS_CSER_0xa090940af374d313")).then([([(col("CHBAL")) + (col("SC"))]) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("liquidity"), when(col("__POLARS_CSER_0xa090940af374d313")).then([(col("LNLSGR")) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("loans"), when(col("__POLARS_CSER_0xf01a75c5e07bcd2e")).then([(col("NCLNLS")) / (col("LNLSGR"))]).otherwise(null.cast(Float64)).alias("noncurrent"), when(col("__POLARS_CSER_0xf01a75c5e07bcd2e")).then([(col("LNATRES")) / (col("LNLSGR"))]).otherwise(null.cast(Float64)).alias("reserves"), col("ROA").alias("roa"), [(when([(col("old_assets")) > (0.0)]).then([(col("ASSET")) / (col("old_assets"))]).otherwise(null.cast(Float64))) - (1.0)].alias("growth_assets"), [(when([(col("old_deposits")) > (0.0)]).then([(col("DEP")) / (col("old_deposits"))]).otherwise(null.cast(Float64))) - (1.0)].alias("growth_deposits"), when([(col("__POLARS_CSER_0xb1907ad80646a679")) & ([(col("BRO")) >= (0.0)])]).then([(col("BRO")) / (col("DEP"))]).otherwise(null.cast(Float64)).alias("brokered_share"), when([(col("__POLARS_CSER_0xb1907ad80646a679")) & ([(col("DEPDOM")) >= (0.0)])]).then([(col("DEPDOM")) / (col("DEP"))]).otherwise(null.cast(Float64)).alias("domestic_deposit_share"), when([(col("__POLARS_CSER_0xa090940af374d313")) & ([(col("SC")) >= (0.0)])]).then([(col("SC")) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("securities_to_assets"), when([(col("__POLARS_CSER_0xa090940af374d313")) & ([(col("CHBAL")) >= (0.0)])]).then([(col("CHBAL")) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("cash_to_assets"), when(col("__POLARS_CSER_0xa090940af374d313")).then([(col("LNLSNET")) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("net_loans_to_assets"), when([(col("__POLARS_CSER_0xf01a75c5e07bcd2e")) & ([(col("LNRE")) >= (0.0)])]).then([(col("LNRE")) / (col("LNLSGR"))]).otherwise(null.cast(Float64)).alias("real_estate_share"), when([(col("__POLARS_CSER_0xf01a75c5e07bcd2e")) & ([(col("LNCI")) >= (0.0)])]).then([(col("LNCI")) / (col("LNLSGR"))]).otherwise(null.cast(Float64)).alias("commercial_loan_share"), when([(col("__POLARS_CSER_0xf01a75c5e07bcd2e")) & ([(col("LNCON")) >= (0.0)])]).then([(col("LNCON")) / (col("LNLSGR"))]).otherwise(null.cast(Float64)).alias("consumer_loan_share"), when([(col("__POLARS_CSER_0xa090940af374d313")) & ([(col("ORE")) >= (0.0)])]).then([(col("ORE")) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("repossessed_to_assets"), when([(col("__POLARS_CSER_0xa090940af374d313")) & ([(col("P3ASSET")) >= (0.0)])]).then([(col("P3ASSET")) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("past_due_30_89_to_assets"), when([(col("__POLARS_CSER_0xa090940af374d313")) & ([(col("P9ASSET")) >= (0.0)])]).then([(col("P9ASSET")) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("past_due_90_to_assets"), when([(col("__POLARS_CSER_0xa090940af374d313")) & ([(col("NAASSET")) >= (0.0)])]).then([(col("NAASSET")) / (col("ASSET"))]).otherwise(null.cast(Float64)).alias("nonaccrual_to_assets"), col("NIMY").alias("nim"), col("RBC1AAJ").alias("tier1_leverage"), col("RBCRWAJ").alias("total_risk_capital")]
+                         WITH_COLUMNS:
+                         [[(col("DEP")) > (0.0)].alias("__POLARS_CSER_0xb1907ad80646a679"), [(col("LNLSGR")) > (0.0)].alias("__POLARS_CSER_0xf01a75c5e07bcd2e"), [(col("ASSET")) > (0.0)].alias("__POLARS_CSER_0xa090940af374d313")] 
+                          simple π 28/28 ["CERT", "REPDTE", "quarter_id", ... 25 other columns]
+                            LEFT JOIN:
+                            LEFT PLAN ON: [col("CERT"), col("quarter_id")]
+                               WITH_COLUMNS:
+                               [[([(col("failed_on")) > (col("report_on"))]) & ([(col("failed_on")) <= (col("horizon"))])].fill_null([false]).strict_cast(Int8).alias("label")] 
+                                simple π 28/28 ["CERT", "REPDTE", "ASSET", ... 25 other columns]
+                                  FILTER [(col("after_structural_exit").not()) & (col("after_failure").not())]
+                                  FROM
+                                     WITH_COLUMNS:
+                                     [[(col("failed_on")) <= (col("report_on"))].fill_null([false]).alias("after_failure"), [(col("exit_on")) < (col("report_on"))].fill_null([false]).alias("after_structural_exit"), col("report_on").dt.offset_by(["1y"]).alias("horizon"), [([(col("report_on").dt.year()) * (4)]) + (col("report_on").dt.quarter().cast(Int32))].alias("quarter_id")] 
+                                      simple π 27/27 ["CERT", "REPDTE", "ASSET", ... 24 other columns]
+                                        LEFT JOIN:
+                                        LEFT PLAN ON: [col("CERT")]
+                                          LEFT JOIN:
+                                          LEFT PLAN ON: [col("CERT")]
+                                             WITH_COLUMNS:
+                                             [col("REPDTE").str.strptime(["raise"]).alias("report_on")] 
+                                              Parquet SCAN [work/bft65b_notebook_vi/financials.parquet]
+                                              PROJECT 24/33 COLUMNS
+                                              SELECTION: [(col("REPDTE")) <= ("20250630")]
+                                              ESTIMATED ROWS: 1682616
+                                          RIGHT PLAN ON: [col("CERT")]
+                                            SELECT [col("CERT"), col("failed_on").strict_cast(Date)]
+                                              Parquet SCAN [work/bft65b_notebook_vi/failure_events.parquet]
+                                              PROJECT 2/10 COLUMNS
+                                              ESTIMATED ROWS: 3036
+                                          END LEFT JOIN
+                                        RIGHT PLAN ON: [col("CERT")]
+                                          SELECT [col("CERT"), col("exit_on").strict_cast(Date)]
+                                            Parquet SCAN [work/bft65b_notebook_vi/exits.parquet]
+                                            PROJECT 2/3 COLUMNS
+                                            ESTIMATED ROWS: 27835
+                                        END LEFT JOIN
+                            RIGHT PLAN ON: [col("CERT"), col("quarter_id")]
+                              SELECT [col("CERT"), [(col("quarter_id")) + (4)], col("ASSET").alias("old_assets"), col("DEP").alias("old_deposits")]
+                                simple π 4/4 ["CERT", "quarter_id", "ASSET", ... 1 other column]
+                                  FILTER [(col("after_structural_exit").not()) & (col("after_failure").not())]
+                                  FROM
+                                     WITH_COLUMNS:
+                                     [[(col("failed_on")) <= (col("report_on"))].fill_null([false]).alias("after_failure"), [(col("exit_on")) < (col("report_on"))].fill_null([false]).alias("after_structural_exit"), [([(col("report_on").dt.year()) * (4)]) + (col("report_on").dt.quarter().cast(Int32))].alias("quarter_id")] 
+                                      simple π 6/6 ["CERT", "ASSET", "DEP", ... 3 other columns]
+                                        LEFT JOIN:
+                                        LEFT PLAN ON: [col("CERT")]
+                                          simple π 5/5 ["CERT", "ASSET", "DEP", ... 2 other columns]
+                                            LEFT JOIN:
+                                            LEFT PLAN ON: [col("CERT")]
+                                               WITH_COLUMNS:
+                                               [col("REPDTE").str.strptime(["raise"]).alias("report_on")] 
+                                                Parquet SCAN [work/bft65b_notebook_vi/financials.parquet]
+                                                PROJECT 4/33 COLUMNS
+                                                SELECTION: [(col("REPDTE")) <= ("20250630")]
+                                                ESTIMATED ROWS: 1682616
+                                            RIGHT PLAN ON: [col("CERT")]
+                                              SELECT [col("CERT"), col("failed_on").strict_cast(Date)]
+                                                Parquet SCAN [work/bft65b_notebook_vi/failure_events.parquet]
+                                                PROJECT 2/10 COLUMNS
+                                                ESTIMATED ROWS: 3036
+                                            END LEFT JOIN
+                                        RIGHT PLAN ON: [col("CERT")]
+                                          SELECT [col("CERT"), col("exit_on").strict_cast(Date)]
+                                            Parquet SCAN [work/bft65b_notebook_vi/exits.parquet]
+                                            PROJECT 2/3 COLUMNS
+                                            ESTIMATED ROWS: 27835
+                                        END LEFT JOIN
+                            END LEFT JOIN
+            END LEFT JOIN
